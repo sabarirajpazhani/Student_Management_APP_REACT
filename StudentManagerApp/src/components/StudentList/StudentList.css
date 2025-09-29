@@ -1,0 +1,47 @@
+.listHeader {
+  color: rgb(174, 103, 241);
+  text-align: center;
+  margin-top: 70px;
+}
+
+.notFound {
+  text-align: center;
+  color: red;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* .studSearch{
+    width: 1px;
+} */
+
+.studTable {
+  padding: 20px;
+}
+
+.filterSearch {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(85, 84, 84, 0.086);
+  width: 96%;
+  margin: 20px auto;
+  border-radius: 20px;
+}
+
+.tableStyle {
+  padding: 30px;
+}
+
+.status {
+  text-align: center;
+}
+
+.dobFilter,
+.nameSearch,
+.sortFilter {
+  text-align: center;
+  background-color: rgba(85, 84, 84, 0.086);
+}

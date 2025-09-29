@@ -1,0 +1,27 @@
+.formHeader{
+    text-align: center;
+    padding: 40px ;
+     color: rgb(174, 103, 241);
+
+}
+
+.studentForm{
+    width: 500px;
+    margin: 0 auto;
+    border: 2px solid white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    width: 70%;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.customColor{
+    background-color: rgb(174, 103, 241);
+}
